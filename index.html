@@ -1,0 +1,1377 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>JapaSub Mergulho | Batismo e Mergulho Autônomo em Bombinhas - SC</title>
+  <meta name="description" content="Viva a magia do mergulho em Bombinhas com a JapaSub. Batismo para iniciantes, saídas guiadas, mergulho credenciado na Praia da Miséria e Sepultura. Agende pelo WhatsApp.">
+  <meta name="robots" content="noindex, nofollow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="JapaSub Mergulho · Bombinhas - SC">
+  <meta property="og:description" content="Batismo de mergulho para iniciantes e saídas credenciadas nas águas mais cristalinas de Bombinhas. Avaliação 5.0 no Google.">
+  <meta property="og:image" content="https://graficoscripto-cmyk.github.io/japasub-mergulho-bombinhas/img/og-image.jpg">
+  <meta property="og:url" content="https://graficoscripto-cmyk.github.io/japasub-mergulho-bombinhas/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-dark: #020f1a;
+      --bg-card: #051b2e;
+      --bg-surface: #0a253d;
+      --cyan-bright: #00f5d4;
+      --cyan-glow: #00b4d8;
+      --cyan-muted: #1e4a6d;
+      --text-main: #f0f7fc;
+      --text-muted: #94b5cb;
+      --text-dim: #628399;
+      --whatsapp-green: #25d366;
+      --gold: #ffb703;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --radius-full: 9999px;
+      --nav-height: 72px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      overflow-x: hidden;
+      line-height: 1.5;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    /* Container base */
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Navbar auto-hide */
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: var(--nav-height);
+      background: rgba(2, 15, 26, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(0, 245, 212, 0.12);
+      z-index: 900;
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .header.header-hidden {
+      transform: translateY(-120%);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100%;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      height: 44px;
+    }
+
+    .nav-brand img {
+      height: 42px;
+      width: auto;
+      display: block;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-links a {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--cyan-bright);
+    }
+
+    .btn-nav-reserve {
+      background: linear-gradient(135deg, var(--cyan-bright), var(--cyan-glow));
+      color: #011424;
+      font-weight: 800;
+      font-size: 0.9rem;
+      padding: 10px 18px;
+      border-radius: var(--radius-full);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 44px;
+      box-shadow: 0 4px 16px rgba(0, 245, 212, 0.25);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .btn-nav-reserve:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 20px rgba(0, 245, 212, 0.4);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding-top: calc(var(--nav-height) + 16px);
+      padding-bottom: 50px;
+      position: relative;
+    }
+
+    .hero-media-wrapper {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      aspect-ratio: 16 / 9;
+      background: var(--bg-surface);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+      margin-bottom: 24px;
+    }
+
+    .hero-media-wrapper picture,
+    .hero-media-wrapper img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .hero-badge-overlay {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: rgba(2, 15, 26, 0.85);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(0, 245, 212, 0.4);
+      padding: 6px 14px;
+      border-radius: var(--radius-full);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    }
+
+    .hero-badge-overlay .stars {
+      color: var(--gold);
+      font-size: 0.95rem;
+    }
+
+    .hero-content {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .hero-tagline {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--cyan-bright);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+
+    .hero-title {
+      font-size: 1.85rem;
+      font-weight: 900;
+      line-height: 1.22;
+      color: #ffffff;
+      margin-bottom: 14px;
+      letter-spacing: -0.5px;
+    }
+
+    .hero-subtitle {
+      font-size: 1rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin-bottom: 24px;
+      font-weight: 500;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      align-items: stretch;
+      max-width: 420px;
+      margin: 0 auto;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--cyan-bright) 0%, var(--cyan-glow) 100%);
+      color: #011424;
+      font-size: 1.05rem;
+      font-weight: 800;
+      padding: 16px 24px;
+      border-radius: var(--radius-full);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 54px;
+      box-shadow: 0 8px 24px rgba(0, 245, 212, 0.3);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .btn-primary:active {
+      transform: scale(0.98);
+    }
+
+    .btn-secondary {
+      background: rgba(10, 37, 61, 0.7);
+      border: 1px solid rgba(0, 245, 212, 0.25);
+      color: var(--text-main);
+      font-size: 0.95rem;
+      font-weight: 700;
+      padding: 14px 22px;
+      border-radius: var(--radius-full);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      transition: background 0.2s, border-color 0.2s;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(10, 37, 61, 1);
+      border-color: var(--cyan-bright);
+    }
+
+    /* Motion Graphic Section: Sonar Náutico */
+    .section-sonar {
+      padding: 60px 0;
+      background: radial-gradient(circle at 50% 30%, #06223b 0%, #020f1a 70%);
+      position: relative;
+      border-top: 1px solid rgba(0, 245, 212, 0.08);
+      border-bottom: 1px solid rgba(0, 245, 212, 0.08);
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    .section-eyebrow {
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--cyan-bright);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-title {
+      font-size: 1.65rem;
+      font-weight: 900;
+      color: #ffffff;
+      line-height: 1.25;
+      letter-spacing: -0.3px;
+    }
+
+    .sonar-radar-box {
+      position: relative;
+      width: 100%;
+      max-width: 520px;
+      aspect-ratio: 1 / 1;
+      margin: 0 auto 30px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #052643 0%, #031422 65%, #010a12 100%);
+      border: 2px solid rgba(0, 245, 212, 0.3);
+      box-shadow: 0 0 40px rgba(0, 245, 212, 0.15), inset 0 0 50px rgba(0, 245, 212, 0.05);
+      overflow: hidden;
+    }
+
+    /* Concentric rings */
+    .sonar-ring {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      border: 1px dashed rgba(0, 245, 212, 0.22);
+      pointer-events: none;
+    }
+    .sonar-ring.ring-1 { width: 30%; height: 30%; }
+    .sonar-ring.ring-2 { width: 60%; height: 60%; }
+    .sonar-ring.ring-3 { width: 88%; height: 88%; }
+
+    /* Crosshairs */
+    .sonar-radar-box::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 50%;
+      width: 1px; height: 100%;
+      background: rgba(0, 245, 212, 0.15);
+    }
+    .sonar-radar-box::after {
+      content: '';
+      position: absolute;
+      top: 50%; left: 0;
+      width: 100%; height: 1px;
+      background: rgba(0, 245, 212, 0.15);
+    }
+
+    /* Sweep Beam Animation */
+    .sonar-sweep {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 50%;
+      height: 50%;
+      transform-origin: top left;
+      background: conic-gradient(from 0deg, rgba(0, 245, 212, 0.45) 0deg, rgba(0, 245, 212, 0.08) 45deg, transparent 90deg);
+      animation: sweepAnim 5s linear infinite;
+      pointer-events: none;
+      border-radius: 0 0 100% 0;
+    }
+
+    @keyframes sweepAnim {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    /* Radar Blips / Interactive Dive Points */
+    .sonar-blip {
+      position: absolute;
+      transform: translate(-50%, -50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      cursor: pointer;
+      z-index: 10;
+    }
+
+    .blip-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--cyan-bright);
+      box-shadow: 0 0 12px var(--cyan-bright);
+      position: relative;
+    }
+
+    .blip-dot::after {
+      content: '';
+      position: absolute;
+      top: -6px; left: -6px;
+      width: 26px; height: 26px;
+      border-radius: 50%;
+      border: 1.5px solid var(--cyan-bright);
+      animation: pulseBlip 2s infinite ease-out;
+    }
+
+    @keyframes pulseBlip {
+      0% { transform: scale(0.6); opacity: 1; }
+      100% { transform: scale(1.8); opacity: 0; }
+    }
+
+    .blip-label {
+      background: rgba(2, 15, 26, 0.9);
+      border: 1px solid rgba(0, 245, 212, 0.35);
+      border-radius: var(--radius-sm);
+      padding: 3px 8px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #ffffff;
+      white-space: nowrap;
+      margin-top: 4px;
+      pointer-events: none;
+    }
+
+    /* Positioning spots */
+    .blip-miseria { top: 52%; left: 48%; }
+    .blip-sepultura { top: 32%; left: 68%; }
+    .blip-arvoredo { top: 20%; left: 30%; }
+    .blip-ribeiro { top: 74%; left: 35%; }
+
+    .sonar-details-card {
+      background: var(--bg-card);
+      border: 1px solid rgba(0, 245, 212, 0.2);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      max-width: 520px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .sonar-details-title {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--cyan-bright);
+      margin-bottom: 6px;
+    }
+
+    .sonar-details-desc {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    /* Experiências de Mergulho */
+    .section-experiences {
+      padding: 60px 0;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .experience-card {
+      background: var(--bg-card);
+      border: 1px solid rgba(0, 245, 212, 0.12);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s, border-color 0.25s;
+    }
+
+    .experience-card:hover {
+      border-color: rgba(0, 245, 212, 0.35);
+      transform: translateY(-2px);
+    }
+
+    .card-thumb {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: var(--bg-surface);
+      position: relative;
+    }
+
+    .card-thumb picture,
+    .card-thumb img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .card-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(2, 15, 26, 0.85);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--cyan-bright);
+      color: var(--cyan-bright);
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: var(--radius-full);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .card-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .card-title {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+
+    .card-text {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+
+    .card-features {
+      list-style: none;
+      margin-bottom: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .card-features li {
+      font-size: 0.88rem;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card-features li svg {
+      width: 16px;
+      height: 16px;
+      fill: var(--cyan-bright);
+      flex-shrink: 0;
+    }
+
+    .card-btn {
+      margin-top: auto;
+      background: rgba(0, 245, 212, 0.1);
+      border: 1px solid rgba(0, 245, 212, 0.3);
+      color: var(--cyan-bright);
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 12px 18px;
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 46px;
+      transition: all 0.2s;
+    }
+
+    .card-btn:hover {
+      background: var(--cyan-bright);
+      color: #011424;
+    }
+
+    /* Tabela Semanal de Saídas (Obrigatória OLC Mergulho) */
+    .section-schedule {
+      padding: 60px 0;
+      background: #041627;
+      border-top: 1px solid rgba(0, 245, 212, 0.08);
+      border-bottom: 1px solid rgba(0, 245, 212, 0.08);
+    }
+
+    .schedule-table-wrap {
+      background: var(--bg-card);
+      border: 1px solid rgba(0, 245, 212, 0.18);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-bottom: 24px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .schedule-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    .schedule-table th,
+    .schedule-table td {
+      padding: 14px 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .schedule-table th {
+      background: rgba(10, 37, 61, 0.8);
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--cyan-bright);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .schedule-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .schedule-table td {
+      font-size: 0.92rem;
+      color: var(--text-main);
+    }
+
+    .day-badge {
+      font-weight: 700;
+      color: #ffffff;
+      display: block;
+    }
+
+    .time-badge {
+      display: inline-block;
+      background: rgba(0, 245, 212, 0.12);
+      color: var(--cyan-bright);
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .schedule-notice {
+      background: rgba(10, 37, 61, 0.6);
+      border-left: 3px solid var(--cyan-bright);
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      padding: 16px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Simulador Interativo SEM Preços */
+    .section-simulator {
+      padding: 60px 0;
+      position: relative;
+    }
+
+    .simulator-card {
+      background: var(--bg-card);
+      border: 1px solid rgba(0, 245, 212, 0.25);
+      border-radius: var(--radius-lg);
+      padding: 24px 20px;
+      max-width: 640px;
+      margin: 0 auto;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+    }
+
+    .sim-step {
+      margin-bottom: 22px;
+    }
+
+    .sim-step-title {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--cyan-bright);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .sim-step-num {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--cyan-bright);
+      color: #011424;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      font-weight: 900;
+    }
+
+    .sim-options-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 10px;
+    }
+
+    .sim-btn {
+      background: rgba(10, 37, 61, 0.7);
+      border: 1.5px solid rgba(0, 245, 212, 0.18);
+      border-radius: var(--radius-md);
+      padding: 12px 10px;
+      color: var(--text-main);
+      font-size: 0.86rem;
+      font-weight: 600;
+      text-align: center;
+      min-height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s;
+    }
+
+    .sim-btn.active {
+      background: var(--cyan-bright);
+      color: #011424;
+      font-weight: 800;
+      border-color: var(--cyan-bright);
+      box-shadow: 0 4px 14px rgba(0, 245, 212, 0.3);
+    }
+
+    .sim-summary-box {
+      background: #020f1a;
+      border: 1px dashed rgba(0, 245, 212, 0.3);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 20px;
+    }
+
+    .sim-summary-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 4px;
+    }
+
+    .sim-summary-text {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.4;
+    }
+
+    .btn-sim-send {
+      width: 100%;
+      background: linear-gradient(135deg, var(--whatsapp-green), #1ebc59);
+      color: #ffffff;
+      font-size: 1.05rem;
+      font-weight: 800;
+      padding: 16px;
+      border-radius: var(--radius-full);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 54px;
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.3);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .btn-sim-send:active {
+      transform: scale(0.98);
+    }
+
+    /* Depoimentos Google 5.0 */
+    .section-reviews {
+      padding: 60px 0;
+      background: #031322;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .review-card {
+      background: var(--bg-card);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+
+    .review-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .reviewer-name {
+      font-weight: 700;
+      color: #ffffff;
+      font-size: 0.95rem;
+    }
+
+    .review-stars {
+      color: var(--gold);
+      font-size: 0.9rem;
+    }
+
+    .review-text {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+      font-style: italic;
+    }
+
+    /* Localização & Base */
+    .section-location {
+      padding: 60px 0;
+    }
+
+    .location-box {
+      background: var(--bg-card);
+      border: 1px solid rgba(0, 245, 212, 0.2);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .loc-icon {
+      width: 48px;
+      height: 48px;
+      background: rgba(0, 245, 212, 0.12);
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+      color: var(--cyan-bright);
+    }
+
+    .loc-address {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+
+    .loc-details {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+      line-height: 1.5;
+    }
+
+    /* Footer */
+    .footer {
+      padding: 36px 0 90px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-dim);
+    }
+
+    .footer a {
+      color: var(--cyan-bright);
+    }
+
+    /* Botão Flutuante WhatsApp (Regra OLC: Bolinha redonda 56x56px) */
+    .btn-wa-float {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      width: 56px;
+      height: 56px;
+      background-color: var(--whatsapp-green);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45);
+      z-index: 999;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .btn-wa-float svg {
+      width: 32px;
+      height: 32px;
+      fill: #ffffff;
+    }
+
+    .btn-wa-float:hover {
+      transform: scale(1.08);
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.6);
+    }
+
+    .btn-wa-float:active {
+      transform: scale(0.95);
+    }
+
+    /* Desktop adjustments */
+    @media (min-width: 768px) {
+      .hero-title {
+        font-size: 2.6rem;
+      }
+      .nav-links {
+        display: flex;
+      }
+      .hero-actions {
+        flex-direction: row;
+        justify-content: center;
+      }
+      .cards-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .reviews-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Header / Navbar -->
+  <header class="header" id="header">
+    <div class="container nav-inner">
+      <a href="#" class="nav-brand" aria-label="JapaSub Mergulho Início">
+        <img src="img/logo.svg" alt="JapaSub Mergulho Bombinhas" width="180" height="42">
+      </a>
+      <nav class="nav-links">
+        <a href="#experiencias">Experiências</a>
+        <a href="#pontos">Pontos</a>
+        <a href="#horarios">Horários</a>
+        <a href="#simulador">Simulador</a>
+      </nav>
+      <a href="#simulador" class="btn-nav-reserve">
+        <span>Reservar</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+      <div class="container">
+        <!-- Foto Real 4K no Topo -->
+        <div class="hero-media-wrapper">
+          <picture>
+            <source srcset="img/hero-desktop.webp" media="(min-width: 768px)">
+            <img src="img/hero-mobile.webp" alt="Mergulho de batismo com vida marinha em Bombinhas - JapaSub" width="1600" height="900" fetchpriority="high">
+          </picture>
+          <!-- Selo Google Nota 5.0 -->
+          <div class="hero-badge-overlay">
+            <span class="stars">★★★★★</span>
+            <span>Nota 5.0 no Google · 9 Avaliações</span>
+          </div>
+        </div>
+
+        <!-- Texto Enxuto e CTAs -->
+        <div class="hero-content">
+          <span class="hero-tagline">Capital do Mergulho Ecológico</span>
+          <h1 class="hero-title">Mergulhe nas Águas Mais Cristalinas de Bombinhas</h1>
+          <p class="hero-subtitle">Batismo subaquático com instrutor dedicado, mergulho autônomo credenciado e saídas diárias na Praia da Miséria e Sepultura.</p>
+          
+          <div class="hero-actions">
+            <a href="#simulador" class="btn-primary">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.04 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.99 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67Z"/></svg>
+              <span>Monte seu Mergulho</span>
+            </a>
+            <a href="#pontos" class="btn-secondary">
+              <span>Explorar Pontos no Radar</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 13l5 5 5-5M7 6l5 5 5-5"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Motion Graphic Autoral: Sonar Náutico de Bombinhas -->
+    <section class="section-sonar" id="pontos">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Radar de Mergulho Subaquático</span>
+          <h2 class="section-title">Pontos de Mergulho de Bombinhas</h2>
+        </div>
+
+        <!-- Radar Sonar Interativo -->
+        <div class="sonar-radar-box">
+          <div class="sonar-ring ring-1"></div>
+          <div class="sonar-ring ring-2"></div>
+          <div class="sonar-ring ring-3"></div>
+          <div class="sonar-sweep"></div>
+
+          <!-- Ponto 1: Praia da Miséria (Base) -->
+          <div class="sonar-blip blip-miseria" onclick="selectSpot('miseria')">
+            <div class="blip-dot"></div>
+            <span class="blip-label">Praia da Miséria (Base)</span>
+          </div>
+
+          <!-- Ponto 2: Praia da Sepultura -->
+          <div class="sonar-blip blip-sepultura" onclick="selectSpot('sepultura')">
+            <div class="blip-dot"></div>
+            <span class="blip-label">Sepultura</span>
+          </div>
+
+          <!-- Ponto 3: Ilha do Arvoredo -->
+          <div class="sonar-blip blip-arvoredo" onclick="selectSpot('arvoredo')">
+            <div class="blip-dot"></div>
+            <span class="blip-label">Ilha do Arvoredo</span>
+          </div>
+
+          <!-- Ponto 4: Praia do Ribeiro -->
+          <div class="sonar-blip blip-ribeiro" onclick="selectSpot('ribeiro')">
+            <div class="blip-dot"></div>
+            <span class="blip-label">P. do Ribeiro</span>
+          </div>
+        </div>
+
+        <!-- Card dinâmico com informações do ponto selecionado -->
+        <div class="sonar-details-card" id="spotCard">
+          <h3 class="sonar-details-title" id="spotTitle">📍 Praia da Miséria (Nossa Base Operacional)</h3>
+          <p class="sonar-details-desc" id="spotDesc">Ponto de partida privativo na Rua Chincharro, 102. Águas calmas, excelente visibilidade e saída direta para as costeiras mais ricas de Bombinhas. Ideal para batismo tranquilo e sem estresse.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experiências de Mergulho -->
+    <section class="section-experiences" id="experiencias">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Experiências Guiadas</span>
+          <h2 class="section-title">Escolha Como Deseja Explorar</h2>
+        </div>
+
+        <div class="cards-grid">
+          <!-- Card 1: Batismo -->
+          <article class="experience-card">
+            <div class="card-thumb">
+              <picture>
+                <img src="img/mergulho-batismo.webp" alt="Batismo de mergulho em Bombinhas" loading="lazy" width="600" height="375">
+              </picture>
+              <span class="card-badge">Mais Procurado</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Batismo Subaquático</h3>
+              <p class="card-text">Sua primeira experiência respirando debaixo d’água com total segurança e calma.</p>
+              <ul class="card-features">
+                <li><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Não precisa saber nadar</li>
+                <li><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Instrutor exclusivo 1 para 1</li>
+                <li><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Equipamento completo incluso</li>
+              </ul>
+              <a href="#simulador" class="card-btn" onclick="preSelectExp('Batismo Subaquático')">Selecionar Batismo</a>
+            </div>
+          </article>
+
+          <!-- Card 2: Mergulho Credenciado -->
+          <article class="experience-card">
+            <div class="card-thumb">
+              <picture>
+                <img src="img/vida-marinha.webp" alt="Mergulho credenciado em recifes de Bombinhas" loading="lazy" width="600" height="375">
+              </picture>
+              <span class="card-badge">Certificados</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Mergulho Credenciado</h3>
+              <p class="card-text">Para quem já possui certificação (Open Water ou superior) e quer explorar recifes profundos.</p>
+              <ul class="card-features">
+                <li><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Cilindro e lastro inclusos</li>
+                <li><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Guia divemaster experiente</li>
+                <li><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Saídas embarcadas e costeiras</li>
+              </ul>
+              <a href="#simulador" class="card-btn" onclick="preSelectExp('Mergulho Credenciado')">Selecionar Credenciado</a>
+            </div>
+          </article>
+
+          <!-- Card 3: Snorkel na Sepultura -->
+          <article class="experience-card">
+            <div class="card-thumb">
+              <picture>
+                <img src="img/ponto-sepultura.webp" alt="Snorkeling e flutuação na Baía da Sepultura" loading="lazy" width="600" height="375">
+              </picture>
+              <span class="card-badge">Toda a Família</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Snorkel & Flutuação</h3>
+              <p class="card-text">Passeio contemplativo com máscara e snorkel nas piscinas naturais da Sepultura e Miséria.</p>
+              <ul class="card-features">
+                <li><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Colete de flutuação e máscara</li>
+                <li><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Encontro com cardumes e tartarugas</li>
+                <li><svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Ideal para crianças e adultos</li>
+              </ul>
+              <a href="#simulador" class="card-btn" onclick="preSelectExp('Snorkel e Flutuação')">Selecionar Snorkel</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tabela Semanal de Saídas (Regra Fixa OLC) -->
+    <section class="section-schedule" id="horarios">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Programação Semanal</span>
+          <h2 class="section-title">Dias e Horários de Saída</h2>
+        </div>
+
+        <div class="schedule-table-wrap">
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th>Dias da Semana</th>
+                <th>Turno Manhã</th>
+                <th>Turno Tarde</th>
+                <th>Local de Encontro</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="day-badge">Segunda a Sexta</span></td>
+                <td><span class="time-badge">09h00 às 12h30</span></td>
+                <td><span class="time-badge">13h30 às 16h30</span></td>
+                <td>Praia da Miséria (Base JapaSub)</td>
+              </tr>
+              <tr>
+                <td><span class="day-badge">Sábado</span></td>
+                <td><span class="time-badge">09h00 às 12h30</span></td>
+                <td><span class="time-badge">13h30 às 16h30</span></td>
+                <td>Praia da Miséria (Base JapaSub)</td>
+              </tr>
+              <tr>
+                <td><span class="day-badge">Domingo</span></td>
+                <td><span class="time-badge">09h00 às 12h30</span></td>
+                <td><span class="time-badge">13h30 às 16h30</span></td>
+                <td>Praia da Miséria (Base JapaSub)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="schedule-notice">
+          <strong>ℹ️ Recomendações importantes:</strong> Chegar com 20 minutos de antecedência na nossa base (Rua Chincharro, 102) para ajuste do equipamento de neoprene, nadadeiras e máscara, além do briefing com o instrutor. As vagas por saída são limitadas para garantir atendimento individualizado.
+        </div>
+      </div>
+    </section>
+
+    <!-- Simulador Interativo "Monte seu Mergulho" SEM PREÇOS -->
+    <section class="section-simulator" id="simulador">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Atendimento Rápido</span>
+          <h2 class="section-title">Monte seu Mergulho Personalizado</h2>
+        </div>
+
+        <div class="simulator-card">
+          <!-- Passo 1: Experiência -->
+          <div class="sim-step">
+            <div class="sim-step-title">
+              <span class="sim-step-num">1</span>
+              <span>Qual experiência você deseja vivenciar?</span>
+            </div>
+            <div class="sim-options-grid" id="optExperience">
+              <button class="sim-btn active" onclick="setSimOption('exp', 'Batismo Subaquático', this)">Batismo (Iniciante)</button>
+              <button class="sim-btn" onclick="setSimOption('exp', 'Mergulho Credenciado', this)">Credenciado (Autônomo)</button>
+              <button class="sim-btn" onclick="setSimOption('exp', 'Snorkel e Flutuação', this)">Snorkel / Flutuação</button>
+            </div>
+          </div>
+
+          <!-- Passo 2: Quantidade de pessoas -->
+          <div class="sim-step">
+            <div class="sim-step-title">
+              <span class="sim-step-num">2</span>
+              <span>Quantas pessoas vão mergulhar?</span>
+            </div>
+            <div class="sim-options-grid" id="optPeople">
+              <button class="sim-btn active" onclick="setSimOption('people', '1 pessoa', this)">1 pessoa</button>
+              <button class="sim-btn" onclick="setSimOption('people', '2 pessoas', this)">2 pessoas</button>
+              <button class="sim-btn" onclick="setSimOption('people', '3 a 4 pessoas', this)">3 a 4 pessoas</button>
+              <button class="sim-btn" onclick="setSimOption('people', 'Grupo (5+ pessoas)', this)">Grupo 5+</button>
+            </div>
+          </div>
+
+          <!-- Passo 3: Turno preferido -->
+          <div class="sim-step">
+            <div class="sim-step-title">
+              <span class="sim-step-num">3</span>
+              <span>Qual turno prefere?</span>
+            </div>
+            <div class="sim-options-grid" id="optShift">
+              <button class="sim-btn active" onclick="setSimOption('shift', 'Manhã (09h00)', this)">Manhã (09h00)</button>
+              <button class="sim-btn" onclick="setSimOption('shift', 'Tarde (13h30)', this)">Tarde (13h30)</button>
+            </div>
+          </div>
+
+          <!-- Resumo da Seleção -->
+          <div class="sim-summary-box">
+            <div class="sim-summary-label">Resumo do seu pedido:</div>
+            <div class="sim-summary-text" id="simSummary">
+              Batismo Subaquático para 1 pessoa no Turno da Manhã (09h00).
+            </div>
+          </div>
+
+          <!-- Botão WhatsApp Direto -->
+          <button class="btn-sim-send" onclick="sendSimWhatsApp()">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.04 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.99 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67Z"/></svg>
+            <span>Verificar Vagas no WhatsApp</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos Reais Google Maps -->
+    <section class="section-reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Avaliações Reais</span>
+          <h2 class="section-title">O Que Nossos Mergulhadores Dizem</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="review-header">
+              <span class="reviewer-name">Liliane Garcia</span>
+              <span class="review-stars">★★★★★</span>
+            </div>
+            <p class="review-text">"Fera! Experiência incrível, atendimento nota mil e muita paciência debaixo d'água."</p>
+          </div>
+
+          <div class="review-card">
+            <div class="review-header">
+              <span class="reviewer-name">Dioneia Corrêa</span>
+              <span class="review-stars">★★★★★</span>
+            </div>
+            <p class="review-text">"Magnífico!🤿🤿🤿 Água límpida, muitos peixinhos e instrutores muito atenciosos."</p>
+          </div>
+
+          <div class="review-card">
+            <div class="review-header">
+              <span class="reviewer-name">Waldeclayson Borges</span>
+              <span class="review-stars">★★★★★</span>
+            </div>
+            <p class="review-text">"Muito bom! Indico de olhos fechados pra quem quer conhecer o fundo do mar em Bombinhas."</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Localização & Base -->
+    <section class="section-location" id="localizacao">
+      <div class="container">
+        <div class="location-box">
+          <div class="loc-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          </div>
+          <h2 class="section-title" style="margin-bottom: 8px;">Onde Estamos Localizados</h2>
+          <p class="loc-address">Praia da Miséria · Rua Chincharro, 102</p>
+          <p class="loc-details">Centro · Bombinhas - SC · CEP 88215-000<br>Ponto nobre com acesso direto ao mar e águas calmas.</p>
+          
+          <a href="https://www.google.com/maps/place/?q=place_id:ChIJgZTN1N2j2JQRV-6YcAd-a6s" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="max-width: 320px; margin: 0 auto;">
+            <span>Abrir no Google Maps</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 JapaSub Mergulho · Bombinhas - SC. Todos os direitos reservados.</p>
+      <p style="margin-top: 6px; font-size: 0.78rem;">Praia da Miséria - Rua Chincharro, 102 - Centro, Bombinhas - SC · WhatsApp: (47) 99644-0400</p>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante WhatsApp (Bolinha 56x56px sem card) -->
+  <a href="https://wa.me/5547996440400?text=Ol%C3%A1%2C%20gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20os%20mergulhos%20em%20Bombinhas!" 
+     class="btn-wa-float" 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     aria-label="Falar pelo WhatsApp com a JapaSub Mergulho">
+    <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.04 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.99 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67Z"/></svg>
+  </a>
+
+  <!-- Script Interativo -->
+  <script>
+    // 1. Auto-hide Header ao rolar para baixo
+    let lastScrollTop = 0;
+    const header = document.getElementById('header');
+
+    window.addEventListener('scroll', () => {
+      const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+      if (currentScroll > lastScrollTop && currentScroll > 80) {
+        header.classList.add('header-hidden');
+      } else {
+        header.classList.remove('header-hidden');
+      }
+      lastScrollTop = Math.max(0, currentScroll);
+    }, { passive: true });
+
+    // 2. Pontos do Radar Sonar
+    const spotsData = {
+      miseria: {
+        title: "📍 Praia da Miséria (Nossa Base Operacional)",
+        desc: "Ponto de partida privativo na Rua Chincharro, 102. Águas calmas, excelente visibilidade e saída direta para as costeiras mais ricas de Bombinhas. Ideal para batismo tranquilo e sem estresse."
+      },
+      sepultura: {
+        title: "🐠 Baía da Sepultura",
+        desc: "Conhecida como o aquário natural de Santa Catarina. Cardumes de sargentinhos, tartarugas marinhas e piscinas de pedras protegidas de ventos. Parada obrigatória para fotos subaquáticas."
+      },
+      arvoredo: {
+        title: "🌊 Reserva Marinha da Ilha do Arvoredo",
+        desc: "Para mergulhadores credenciados. Visibilidade que pode passar de 15 metros, cânions subaquáticos, grandes peixes de passagem e rica fauna bentônica."
+      },
+      ribeiro: {
+        title: "🤿 Praia do Ribeiro",
+        desc: "Enseada abrigada entre Bombas e Bombinhas com águas calmas e areia clara. Ótimo ponto para flutuação e iniciação subaquática."
+      }
+    };
+
+    function selectSpot(key) {
+      const data = spotsData[key];
+      if (!data) return;
+      document.getElementById('spotTitle').innerText = data.title;
+      document.getElementById('spotDesc').innerText = data.desc;
+    }
+
+    // 3. Estado do Simulador
+    const simState = {
+      exp: 'Batismo Subaquático',
+      people: '1 pessoa',
+      shift: 'Manhã (09h00)'
+    };
+
+    function setSimOption(type, value, btn) {
+      simState[type] = value;
+      const parent = btn.parentElement;
+      const btns = parent.querySelectorAll('.sim-btn');
+      btns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      updateSimSummary();
+    }
+
+    function preSelectExp(expName) {
+      simState.exp = expName;
+      const container = document.getElementById('optExperience');
+      const btns = container.querySelectorAll('.sim-btn');
+      btns.forEach(b => {
+        if (b.innerText.includes(expName.split(' ')[0])) {
+          b.classList.add('active');
+        } else {
+          b.classList.remove('active');
+        }
+      });
+      updateSimSummary();
+    }
+
+    function updateSimSummary() {
+      const summary = `${simState.exp} para ${simState.people} no Turno da ${simState.shift}.`;
+      document.getElementById('simSummary').innerText = summary;
+    }
+
+    function sendSimWhatsApp() {
+      const msg = `Olá JapaSub Mergulho! Gostaria de verificar disponibilidade para:\n- Experiência: ${simState.exp}\n- Pessoas: ${simState.people}\n- Turno preferido: ${simState.shift}\n\nPodem me passar mais detalhes de como funciona?`;
+      const url = `https://wa.me/5547996440400?text=${encodeURIComponent(msg)}`;
+      window.open(url, '_blank');
+    }
+  </script>
+</body>
+</html>
